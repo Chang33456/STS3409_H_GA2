@@ -1,4 +1,0 @@
-Source_File,Raw_Value_Column,Clean_Column,Requested_Start_Header,Requested_End_Header,Fill_Sentinel_Used,Raw_Rows,Invalid_Dates,Raw_NA,Sentinel_Count,Duplicate_Dates,Duplicate_Value_Conflicts,Clean_Rows,Actual_Start_Date,Actual_End_Date,Meets_GA2_Min_18250
-Air_Temp.csv,GLDAS_CLSM025_D_2_0_Tair_f_tavg,Tair_K,1950-01-01T00:00:00Z,2023-01-31T23:59:59Z,-9999,23740,0,0,0,0,0,23740,1950-01-01,2014-12-30,TRUE
-Wind_speed.csv,GLDAS_CLSM025_D_2_0_Wind_f_tavg,Wind_ms,1950-01-01T00:00:00Z,2023-01-31T23:59:59Z,-9999,23740,0,0,0,0,0,23740,1950-01-01,2014-12-30,TRUE
-Air_Pres.csv,mean_GLDAS_CLSM025_D_2_0_Psurf_f_tavg,Psurf_Pa,1950-01-01T00:00:00Z,2023-01-31T23:59:59Z,-9999,23740,0,0,0,0,0,23740,1950-01-01,2014-12-30,TRUE
